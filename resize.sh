@@ -7,7 +7,7 @@ directory="."
 current_dir=$(pwd)
 set +x
 # Get the filename and extension
-file="$current_dir/wrong.gif"
+file="$current_dir/peace.gif"
 filename=$(basename "$file")
 extension="${filename##*.}"
 
